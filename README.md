@@ -16,6 +16,7 @@
   🟢 <a href="#github-snapshot">SNAPSHOT</a> &nbsp;·&nbsp;
   🔴 <a href="#contributions">CONTRIBUTION GRID</a> &nbsp;·&nbsp;
   🟣 <a href="#about">ABOUT</a> &nbsp;·&nbsp;
+  💼 <a href="#experience">EXPERIENCE</a> &nbsp;·&nbsp;
   🟡 <a href="#engineering-focus">FOCUS</a> &nbsp;·&nbsp;
   🍃 <a href="#engineering-ecosystem">ECOSYSTEM</a> &nbsp;·&nbsp;
   🔵 <a href="#engineering-stack">TECH STACK</a> &nbsp;·&nbsp;
@@ -48,7 +49,17 @@
 
 I’m a Computer Science & Engineering graduate focused on building practical software applications and strengthening my foundations in **Python, SQL, backend engineering, web technologies, and AI/ML**. I learn by creating projects that connect interfaces, APIs, databases, automation, and data workflows.
 
-I’m open to **entry-level software development opportunities**, particularly Python/backend, full-stack, SQL/data, and applied AI/ML roles. The sections below distinguish project-backed experience from learning topics.
+I’m currently working as a **Software Developer Intern at Infy Inno Tech** in **Gachibowli, Hyderabad**, a role I started in **November 2026**.
+
+I’m also open to **entry-level software development opportunities**, particularly Python/backend, full-stack, SQL/data, and applied AI/ML roles. The sections below distinguish project-backed experience from learning topics.
+
+---
+
+<a id="experience"></a>
+## CURRENT EXPERIENCE
+
+**Software Developer Intern — Infy Inno Tech**  
+Gachibowli, Hyderabad · **November 2026 – Present**
 
 ---
 

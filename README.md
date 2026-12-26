@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/mahitech580"><img src="https://img.shields.io/badge/GitHub-mahitech580-071321?style=for-the-badge&amp;logo=github&amp;logoColor=67E8F9" alt="GitHub profile" /></a>
   <a href="https://www.linkedin.com/in/mahendra-sai-kondaveeti-93438b279/"><img src="https://img.shields.io/badge/LinkedIn-Connect-071321?style=for-the-badge&amp;logo=linkedin&amp;logoColor=67E8F9" alt="LinkedIn profile" /></a>
-  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20ENTRY--LEVEL-071321?style=for-the-badge&amp;labelColor=111827&amp;color=0e7490" alt="Open to entry-level roles" />
+  <img src="https://img.shields.io/badge/STATUS-CURRENT%20ROLE-071321?style=for-the-badge&amp;labelColor=111827&amp;color=0e7490" alt="Currently working as a Software Developer Intern at Infy Inno Tech" />
 </p>
 
 <p align="center">
@@ -42,16 +42,16 @@
 
 <a id="about"></a>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mahitech580/mahitech580/main/assets/sections/about-panel.svg" alt="Animated terminal-style About panel for Mahendra Sai Kondaveeti, CSE graduate 2026, focused on Python, SQL, backend development, and applied AI/ML" width="100%" />
+  <img src="https://raw.githubusercontent.com/mahitech580/mahitech580/main/assets/sections/about-panel.svg" alt="About panel for Mahendra Sai Kondaveeti, currently a Software Developer Intern at Infy Inno Tech, focused on Python, SQL, backend development, and applied AI/ML" width="100%" />
 </p>
 
 
 
-I’m a Computer Science & Engineering graduate focused on building practical software applications and strengthening my foundations in **Python, SQL, backend engineering, web technologies, and AI/ML**. I learn by creating projects that connect interfaces, APIs, databases, automation, and data workflows.
+I’m currently working as a **Software Developer Intern at Infy Inno Tech** in **Gachibowli, Hyderabad**, a role I started in **November 2026**. I build practical software and continue strengthening my foundations in **Python, SQL, backend engineering, web technologies, and AI/ML** through hands-on projects.
 
-I’m currently working as a **Software Developer Intern at Infy Inno Tech** in **Gachibowli, Hyderabad**, a role I started in **November 2026**.
+I completed my **B.Tech in Computer Science & Engineering in 2026**. My project work connects interfaces, APIs, databases, automation, and data workflows.
 
-I’m also open to **entry-level software development opportunities**, particularly Python/backend, full-stack, SQL/data, and applied AI/ML roles. The sections below distinguish project-backed experience from learning topics.
+My technical interests include Python/backend development, full-stack applications, SQL/data engineering, and applied AI/ML. The sections below distinguish project-backed work from areas I’m continuing to learn.
 
 ---
 
